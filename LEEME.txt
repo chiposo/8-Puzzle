@@ -1,0 +1,7 @@
+8 PUZZLE - Audio mejorado
+
+Extrae todo el ZIP en una carpeta. Ejecuta compilar_y_jugar.bat.
+Si ya tienes SFML 3 en MSYS2 UCRT64, no necesitas otro paquete.
+No muevas la carpeta sonidos. Si tienes puntuaciones.txt de una version anterior, copialo a esta carpeta.
+Los efectos WAV son originales, sintetizados en estereo a 48000 Hz, PCM 16 bits.
+El boton Sonido permite silenciar todos los efectos. No hay musica continua.
